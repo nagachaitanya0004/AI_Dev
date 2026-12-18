@@ -1,0 +1,5 @@
+Food: 500
+Travel: 200
+Books: 800
+Shopping: 1200
+Electricity: 900
