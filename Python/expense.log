@@ -1,0 +1,25 @@
+2026-12-19 10:38:33,111 - DEBUG - Debug message
+2026-12-19 10:38:33,111 - INFO - Application started
+2026-12-19 10:38:33,111 - WARNING - Unusual expense detected
+2026-12-19 10:38:33,111 - ERROR - Unable to process expense
+2026-12-19 10:38:33,111 - CRITICAL - Critical application failure
+2026-12-19 10:38:44,182 - DEBUG - Debug message
+2026-12-19 10:38:44,182 - INFO - Application started
+2026-12-19 10:38:44,182 - WARNING - Unusual expense detected
+2026-12-19 10:38:44,182 - ERROR - Unable to process expense
+2026-12-19 10:38:44,182 - CRITICAL - Critical application failure
+2026-12-19 10:41:18,064 - DEBUG - Debug message
+2026-12-19 10:41:18,065 - INFO - Application started
+2026-12-19 10:41:18,065 - WARNING - Unusual expense detected
+2026-12-19 10:41:18,065 - ERROR - Unable to process expense
+2026-12-19 10:41:18,065 - CRITICAL - Critical application failure
+2026-12-19 10:41:23,051 - DEBUG - Debug message
+2026-12-19 10:41:23,051 - INFO - Application started
+2026-12-19 10:41:23,051 - WARNING - Unusual expense detected
+2026-12-19 10:41:23,051 - ERROR - Unable to process expense
+2026-12-19 10:41:23,051 - CRITICAL - Critical application failure
+2026-12-19 10:41:25,304 - DEBUG - Debug message
+2026-12-19 10:41:25,304 - INFO - Application started
+2026-12-19 10:41:25,304 - WARNING - Unusual expense detected
+2026-12-19 10:41:25,304 - ERROR - Unable to process expense
+2026-12-19 10:41:25,304 - CRITICAL - Critical application failure
