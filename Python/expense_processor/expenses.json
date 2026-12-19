@@ -1,0 +1,17 @@
+[
+    {
+        "category" : "Food",
+        "amount" : 500,
+        "payment_method" : "UPI"
+    },
+    {
+        "category" : "Travel",
+        "amount" : 200,
+        "payment_method" : "Cash"
+    },
+    {
+        "category" : "Books",
+        "amount" : 800,
+        "payment_method" : "Card"
+    }
+]

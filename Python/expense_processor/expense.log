@@ -1,0 +1,35 @@
+INFO:root:Expenses loaded successfully
+2026-12-19 13:27:03,273 - INFO - Expenses loaded successfully
+2026-12-19 13:40:22,559 - INFO - Expenses loaded successfully
+2026-12-19 13:45:28,347 - INFO - Expenses loaded successfully
+2026-12-19 13:56:25,043 - INFO - Expenses loaded successfully
+2026-12-19 13:56:25,044 - INFO - Valid expense
+2026-12-19 13:56:25,044 - INFO - Valid expense
+2026-12-19 13:56:25,044 - INFO - Valid expense
+2026-12-19 14:11:09,407 - INFO - Expenses loaded successfully
+2026-12-19 14:11:09,407 - INFO - Valid expense
+2026-12-19 14:11:09,407 - INFO - Valid expense
+2026-12-19 14:11:09,407 - INFO - Valid expense
+2026-12-19 14:11:09,407 - INFO - Vaild expense
+2026-12-19 14:11:09,407 - INFO - Vaild expense
+2026-12-19 14:11:09,407 - INFO - Vaild expense
+2026-12-19 14:13:42,684 - INFO - Expenses loaded successfully
+2026-12-19 14:13:42,684 - INFO - Vaild expense: Food - 500
+2026-12-19 14:13:42,684 - INFO - Vaild expense: Travel - 200
+2026-12-19 14:13:42,684 - INFO - Vaild expense: Books - 800
+2026-12-19 14:15:18,753 - INFO - Expenses loaded successfully
+2026-12-19 14:15:18,754 - INFO - Valid expense: Food - 500
+2026-12-19 14:15:18,754 - INFO - Valid expense: Travel - 200
+2026-12-19 14:15:18,754 - INFO - Valid expense: Books - 800
+2026-12-19 14:24:41,920 - INFO - Expenses loaded successfully
+2026-12-19 14:24:41,920 - INFO - Valid expense: Food - 500
+2026-12-19 14:24:41,920 - INFO - Valid expense: Travel - 200
+2026-12-19 14:24:41,920 - INFO - Valid expense: Books - 800
+2026-12-19 14:26:47,477 - INFO - Expenses loaded successfully
+2026-12-19 14:26:47,477 - INFO - Valid expense: Food - 500
+2026-12-19 14:26:47,477 - INFO - Valid expense: Travel - 200
+2026-12-19 14:26:47,477 - INFO - Valid expense: Books - 800
+2026-12-19 14:28:22,390 - INFO - Expenses loaded successfully
+2026-12-19 14:28:22,390 - INFO - Valid expense: Food - 500
+2026-12-19 14:28:22,391 - INFO - Valid expense: Travel - 200
+2026-12-19 14:28:22,391 - INFO - Valid expense: Books - 800
