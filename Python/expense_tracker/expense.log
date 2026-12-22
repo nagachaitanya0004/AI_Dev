@@ -1,0 +1,16 @@
+2026-12-21 21:44:16,295 - INFO - Expenses loaded successfully
+2026-12-21 21:44:16,295 - INFO - Valid expense: Food - 500
+2026-12-21 21:44:16,295 - INFO - Valid expense: Travel - 200
+2026-12-21 21:44:16,295 - INFO - Valid expense: Books - 800
+2026-12-21 21:47:16,612 - INFO - Expenses loaded successfully
+2026-12-21 21:47:16,612 - INFO - Valid expense: Food - 500
+2026-12-21 21:47:16,612 - ERROR - Invalid expense: Amount must be greater than zero
+2026-12-21 21:47:16,612 - INFO - Valid expense: Books - 800
+2026-12-21 21:47:25,383 - INFO - Expenses loaded successfully
+2026-12-21 21:47:25,383 - INFO - Valid expense: Food - 500
+2026-12-21 21:47:25,383 - ERROR - Invalid expense: Amount must be greater than zero
+2026-12-21 21:47:25,383 - INFO - Valid expense: Books - 800
+2026-12-21 22:54:06,963 - INFO - Expenses loaded successfully
+2026-12-21 22:54:06,963 - INFO - Valid expense: Food - 500
+2026-12-21 22:54:06,963 - INFO - Valid expense: Travel - 200
+2026-12-21 22:54:06,963 - INFO - Valid expense: Books - 800
