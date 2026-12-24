@@ -1,0 +1,3 @@
+{"category": "Food", "amount": 250, "payment_method": "UPI"}
+{"category": "Travel", "amount": 120, "payment_method": "Cash"}
+{"category": "Shopping", "amount": 500, "payment_method": "Card"}
